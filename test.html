@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <title>Test - Shto në Shportë</title>
+</head>
+<body>
+
+  <h2>Produkt: Laptop - 899.99 €</h2>
+  <button onclick="addToCart()">Shto në Shportë</button>
+
+  <p><strong>Totali:</strong> <span id="total">0.00</span> €</p>
+
+  <script>
+    let total = 0;
+
+    function addToCart() {
+      total += 899.99;
+      document.getElementById("total").textContent = total.toFixed(2);
+      alert("U shtua në shportë! Totali: " + total.toFixed(2) + " €");
+    }
+  </script>
+
+</body>
+</html>
